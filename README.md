@@ -1,1 +1,18 @@
-# basketball-legends.1
+# basketball-legends.1<html>
+<body>
+<script>
+async function load(){
+	var response = await
+    fetch("https://cdn.jsdelivr.net/gh/faralong/test@main/basketballlegendss.html");
+    var html = await response.text();
+
+    
+    document.open()
+    document.write(html)
+    document.close()
+    
+}
+load()
+</script>
+</body>
+</html>
